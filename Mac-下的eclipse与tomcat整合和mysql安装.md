@@ -9,6 +9,7 @@
 
 ## mysql 安装配置
 http://dev.mysql.com/downloads/workbench/
+
 mysql-workbench-community-6.3.6-osx-x86_64.dmg
 mysql-5.7.11-osx10.10-x86_64.dmg
 安装完成mysql注意最后弹出窗口中的密码需要保存，以便在后面登录后修改root密码.
